@@ -35,4 +35,11 @@
         commit -m "Arreglados conflictos"
 20      add .
         commit -m "Paso 20"
-    
+21      tag FusionCompletada
+22      push origin master --tags   Nos indican que hay que hacer un pull y solucionar conflictos
+        code datosPersonales        
+        add .
+        commit -m "Resuelto conflictos en datosPersonales.txt"
+        push origin master --tags
+23      add ., commit -m "Paso 23"
+        push origin master
