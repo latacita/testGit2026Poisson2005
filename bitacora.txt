@@ -27,3 +27,12 @@
 14      add ., commit -m "Paso 14"
 15      checkout Herramientas
 16      stash pop
+17      chekout master
+18      merge --no-ff Herramientas  Al no haber ningun commit en master, forzamos que sea recursivo
+19      merge DatosPersonales       No hace falta forzar ya que hubo commit en master
+        code bitacora.txt           Para arreglar los conflictos
+        add bitacora.txt
+        commit -m "Arreglados conflictos"
+20      add .
+        commit -m "Paso 20"
+    
