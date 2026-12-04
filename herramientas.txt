@@ -1,0 +1,2 @@
+Herramientas usadas: terminal para comandos git y sourcetree
+***

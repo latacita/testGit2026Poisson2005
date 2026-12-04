@@ -1,8 +1,22 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): Garcia Sebrango David                                     %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+1       clone                       Clonamos repo
+2       checkout -b DatosPersonales     
+3       editamos archivo
+4       editamos bitacora
+5       guardamos archivo, add.     Podemos hacer status para ver que se nos añaden los 2 archivos editados
+        commit -m "Paso 05"
+6       checkout c32a6ef            Nos movemos al commit donde se creo DatosPersonales
+7       checkout -b Herramientas
+8       edit herramientas.txt
+9       edit bitacora.txt, add . 
+        commit -m "Paso 09"
+15      checkout Herramientas
+16      stash pop
+
