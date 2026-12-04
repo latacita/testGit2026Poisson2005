@@ -1,8 +1,14 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): Garcia Sebrango David                                     %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+1       clone                       Clonamos repo
+2       checkout -b DatosPersonales     
+3       editamos archivo
+4       editamos bitacora
+5       guardamos archivo, add.
+6       commit -m "Paso 05"
