@@ -11,9 +11,12 @@
 3       editamos archivo
 4       editamos bitacora
 5       guardamos archivo, add.     Podemos hacer status para ver que se nos añaden los 2 archivos editados
-6       commit -m "Paso 05"
-7       checkout c32a6ef            Nos movemos al commit donde se creo DatosPersonales
-8       checkout -b Herramientas
-9       edit herramientas.txt
-10      edit bitacora.txt, add .
-11      commit -m "Paso 09"
+        commit -m "Paso 05"
+6       checkout c32a6ef            Nos movemos al commit donde se creo DatosPersonales
+7       checkout -b Herramientas
+8       edit herramientas.txt
+9       edit bitacora.txt, add . 
+        commit -m "Paso 09"
+15      checkout Herramientas
+16      stash pop
+
