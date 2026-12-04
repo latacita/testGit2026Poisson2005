@@ -12,3 +12,11 @@
 4       editamos bitacora
 5       guardamos archivo, add.
 6       commit -m "Paso 05"
+10      edit
+11      stash, checkout master      Se nos queja de que hay archivos modificadospara ello realizamos stash para guardar los ***
+12      checkout DatosPersonales, 
+        push origin DatosPersonales 
+13                                  En cuanto a las fusiones vamos a poner que se hace primero un merge de la rama DatosPersonales,
+                                    como no hay commits en master sera Fast forward, si realizamos despues la fusion de la rama Herramientas
+                                    habria una fusion por ORT, indicando que seria recursiva dado que ha hubo un commit al fusionar la rama
+14      add ., commit -m "Paso 14"
